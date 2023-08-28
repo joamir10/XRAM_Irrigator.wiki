@@ -34,7 +34,7 @@ Part two **Monitoring system**,in this part thare is a graph in iot app helps yo
 - Solar panel >> 150 EGP
 Total Cost = 800 EGP
 
-## Ecofeasibility
+## Eco Feasibility
 For 100 acres
 The cost of the cultivation and production process
 Cost of the device: 80,000 EGP per 100 acres (100 devices).
