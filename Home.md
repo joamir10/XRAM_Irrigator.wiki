@@ -20,7 +20,7 @@ Part two **Monitoring system**,in this part thare is a graph in iot app helps yo
 - Fast respond for water or power cut
 - Solar panels as green Energy source
 
-##Materials & Cost for one devise
+## Materials & Cost for one devise
 - ESP32 >> 300 EGP
 - Soil Moisture Sensor >> 40 EGP
 - DhT11 Sensor >> 40 EGP
@@ -34,7 +34,7 @@ Part two **Monitoring system**,in this part thare is a graph in iot app helps yo
 - Solar panel >> 150 EGP
 Total Cost = 800 EGP
 
-## ECOFEASIBILITy
+## Ecofeasibility
 For 100 acres
 The cost of the cultivation and production process
 Cost of the device: 80,000 EGP per 100 acres (100 devices).
